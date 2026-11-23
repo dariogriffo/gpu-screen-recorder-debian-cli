@@ -23,7 +23,7 @@ FULL_VERSION="${VERSION}-${BUILD_VERSION}~${DIST}"
 
 case "$DIST" in
     bookworm|trixie|forky|sid)        BASE_IMAGE="debian:${DIST}"; SUFFIX="" ;;
-    noble|questing|resolute)          BASE_IMAGE="ubuntu:${DIST}"; SUFFIX="_ubu" ;;
+    noble|questing|resolute|stonking) BASE_IMAGE="ubuntu:${DIST}"; SUFFIX="_ubu" ;;
     *) echo "❌ Unsupported distribution: ${DIST}" >&2; exit 1 ;;
 esac
 

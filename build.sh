@@ -17,7 +17,7 @@ fi
 
 # Jammy is left out: its ffmpeg 4.4 and Vulkan headers are too old for
 # upstream's Vulkan encoder.
-for dist in bookworm trixie forky sid noble questing resolute; do
+for dist in bookworm trixie forky sid noble questing resolute stonking; do
     ./build_deb.sh "$VERSION" "$BUILD_VERSION" "$dist"
 done
 

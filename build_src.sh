@@ -44,7 +44,7 @@ CHANGELOG
     echo "    ✅ ${FULL_VERSION}"
 }
 
-for dist in bookworm trixie forky sid noble questing resolute; do
+for dist in bookworm trixie forky sid noble questing resolute stonking; do
     build_source_package "$dist"
 done
 

@@ -45,7 +45,7 @@ jobs:
       matrix:
         # Jammy is left out: its ffmpeg 4.4 and Vulkan headers are too old
         # for upstream's Vulkan encoder.
-        dist: [bookworm, trixie, forky, sid, noble, questing, resolute]
+        dist: [bookworm, trixie, forky, sid, noble, questing, resolute, stonking]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
